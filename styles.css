@@ -259,6 +259,26 @@ li {
   padding: 1.5rem;
 }
 
+.transcript-card {
+  display: grid;
+  gap: 1rem;
+}
+
+.speaker-block {
+  padding: 1rem 1.1rem;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(107, 77, 99, 0.1);
+}
+
+.speaker-name {
+  margin: 0 0 0.35rem;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--berry);
+}
+
 .feature-card-large {
   background: linear-gradient(180deg, rgba(255, 226, 205, 0.92), rgba(255, 250, 244, 0.92));
 }
